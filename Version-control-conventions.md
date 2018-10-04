@@ -9,9 +9,7 @@ Our repositories contain a few of special branches:
 | `master` | This is the branch that holds the latest released version. It should not contain any code that hasn't been properly reviewed and tested. |
 | `develop` * | This is the branch that holds code that is in active development and which will be published in the next release. Whenever creating a new branch, this branch should be used. |
 | `release/*.*` | This is the branch that's created when making a Release Candidate to ensure development can continue on `trunk`. |
-| `hotfix/*.*` | This is the branch used for creating patches for the latest release. This branch is always based on `master`, not on trunk. 
-
-**\* In some repositories, `develop` is still called `trunk`. This is something we will be changing in the future.**
+| `hotfix/*.*` | This is the branch used for creating patches for the latest release. This branch is always based on `master`, not on trunk.
 
 ### Exceptions
 
