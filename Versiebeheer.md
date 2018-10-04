@@ -1,5 +1,5 @@
 # Versiebeheer
-Voor het versiebeheer gebruikt Q Soft de richtlijnen van Semantic Versioning. Dit is de standaard voor begrijpelijke en “Machine-readable” versie nummering.
+Voor het versiebeheer gebruikt Q Soft de richtlijnen van _Semantic Versioning_. Dit is de standaard voor begrijpelijke en “Machine-readable” versie nummering.
 
 ## Pre Alpha (0)
 Wanneer een applicatie wordt ontwikkeld start deze altijd bij versie 0.
