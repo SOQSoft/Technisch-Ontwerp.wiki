@@ -13,7 +13,7 @@ De code style houdt in dat:
 9. Probeer geen random spaties in de code te hebben voorbeeld: `if(someVariable == 21)....`   (puntjes zijn spaties). 
 10.   We maken alleen gebruik van `var` wanneer je uit de code makkelijk kan halen welke klasse de `var` is. 
 11. Fields, properties moeten altijd aan de top van de klasse gedetineerd worden dus niet
-12. Alle code *moet* in het Engels zijn dus geen Nederlandse naamgeving
+12. Alle code **moet** in het Engels zijn dus geen Nederlandse naamgeving
 ```C#
 public void DoSomething()
 {
