@@ -127,7 +127,7 @@ Fout:
 if (x==y)
 ```
 
-##1.5 benamingen
+## 1.5 benamingen
 * Gebruik géén Hongaarse notatie
 * Gebruik géén prefix voor member variables(m_,s_,i_, etc.)
 * Gebruik een prefix variabel voor een private variable (` private string _fooBar `)
