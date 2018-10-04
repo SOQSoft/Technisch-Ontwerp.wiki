@@ -141,3 +141,6 @@ if (x==y)
 * Gebruik géén prefix voor enums, classes of delegates
 
 de reden voor deze regels (geen hongaarse notering, geen prefix voor member variables, etc.) is om er voor te zorgen dat de source code consistent blijft, en als extraatje blijft de code goed leesbaar
+
+# 2 Reformat tools
+Wij maken gebruik van [ReSharper](https://www.jetbrains.com/resharper/)
