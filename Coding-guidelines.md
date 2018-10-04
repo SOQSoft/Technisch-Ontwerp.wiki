@@ -1,4 +1,5 @@
 In onze code maken we gebruik van de visual studio standaard. Dit betekend dat we gebruik maken van de code guidelines van visual studio en en de format tool van visual studio (CTRL + K + D). 
+https://github.com/dotnet/corefx/blob/master/Documentation/coding-guidelines/coding-style.md
 
 De code style houdt in dat: 
 
