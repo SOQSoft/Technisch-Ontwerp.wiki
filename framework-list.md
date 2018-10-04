@@ -26,6 +26,7 @@
 - https://github.com/fluentscheduler/FluentScheduler
 - https://github.com/JamesNK/Newtonsoft.Json
 - https://github.com/jstedfast/MailKit
+- https://github.com/zijianhuang/webapiclientgen
 
 ## Website
 - https://github.com/aspnetboilerplate/aspnetboilerplate
