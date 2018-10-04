@@ -1,6 +1,6 @@
 ![I will not write messy code](https://i1.wp.com/thecuriousdev.org/wp-content/uploads/2017/12/messy-code.gif?fit=657%2C352&ssl=1)
 # 0. GÉÉN nederlandse woorden in de source code
-[Cuck](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#2)
+[Cuck](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#2-reformat-tools)
 # 1. Style guidelines
 ## 1.1 Tabs & Indenting
 Tab characters (\0x09) worden **niet** gebruikt in code. Alle indentation binnen code word gedaan d.m.v **4 spaties**
