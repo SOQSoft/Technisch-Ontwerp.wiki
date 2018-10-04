@@ -1,4 +1,3 @@
-## Coding guidelines
 In onze code maken we gebruik van de visual studio standaard. Dit betekend dat we gebruik maken van de code guidelines van visual studio en en de formatting van visual studio (CTRL + K + D). 
 
 De code style houdt in dat: 
