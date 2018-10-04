@@ -1,4 +1,4 @@
-In onze code maken we gebruik van de visual studio standaard. Dit betekend dat we gebruik maken van de code guidelines van visual studio en en de formatting van visual studio (CTRL + K + D). 
+In onze code maken we gebruik van de visual studio standaard. Dit betekend dat we gebruik maken van de code guidelines van visual studio en en de format tool van visual studio (CTRL + K + D). 
 
 De code style houdt in dat: 
 
@@ -13,7 +13,7 @@ De code style houdt in dat:
 9. Probeer geen random spaties in de code te hebben voorbeeld: `if(someVariable == 21)....`   (puntjes zijn spaties). 
 10.   We maken alleen gebruik van `var` wanneer je uit de code makkelijk kan halen welke klasse de `var` is. 
 11. Fields, properties moeten altijd aan de top van de klasse gedetineerd worden dus niet
-
+12. Alle code *moet* in het Engels zijn dus geen Nederlandse naamgeving
 ```C#
 public void DoSomething()
 {
@@ -22,7 +22,7 @@ public void DoSomething()
 public string name { get; set; }
 ```
 
-We maken ook gebruik van een automatische check doormiddel van de [.NET Codeformatter Tool](https://github.com/dotnet/codeformatter) als er code gecommit wordt die niet voldoet aan deze eisen wordt deze dan ook niet geaccepteerd en wordt aan de persoon die het gecommit heeft gevraagd om het te verbeteren. 
+We maken ook gebruik van een automatische check door middel van de [.NET Codeformatter Tool](https://github.com/dotnet/codeformatter) als er code gecommit wordt die niet voldoet aan deze eisen wordt deze dan ook niet geaccepteerd en wordt aan de persoon die het gecommit heeft gevraagd om het te verbeteren. 
 
 Tools om de je code te laten controlleren: 
 [.NET Codeformatter Tool](https://github.com/dotnet/codeformatter) 
