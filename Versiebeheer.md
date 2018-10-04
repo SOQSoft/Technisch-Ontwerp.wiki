@@ -4,7 +4,7 @@ Voor het versiebeheer gebruikt Q Soft de richtlijnen van Semantic Versioning. Di
 ## Pre Alpha (0)
 Wanneer een applicatie wordt ontwikkeld start deze altijd bij versie 0.
 
-## Alpha & Beta(0.x.y)
+## Alpha & Beta (0.x.y)
 Na versie 0 wordt het versienummer 0.0.1 wanneer de applicatie backwards compatible is met versie 0, zoniet dan wordt het versie 0.1.0. 
 
 (Wanneer versie 0.9 wordt bereikt gaat het gewoon verder naar 0.10, 0.11, 0.12, ...)
