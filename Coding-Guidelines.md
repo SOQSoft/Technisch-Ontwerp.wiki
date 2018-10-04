@@ -1,6 +1,24 @@
 ![I will not write messy code](https://i1.wp.com/thecuriousdev.org/wp-content/uploads/2017/12/messy-code.gif?fit=657%2C352&ssl=1)
+
+# Inleiding:
+
+[0 GÉÉN nederlandse woorden in de source code](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#0-g%C3%89%C3%89n-nederlandse-woorden-in-de-source-code)
+
+[1. Style guidelines](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#1-style-guidelines)
+
+* [1.1 Tabs & Indenting](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#11-tabs--indenting)
+
+* [1.2 Bracing](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#12-bracing)
+
+* [1.3 Single line statements](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#13-single-line-statements)
+
+* [1.4 Spacing](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#14-spacing)
+
+* [1.5 benamingen](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#15-benamingen)
+
+[2 Reformat tools](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#2-reformat-tools)
+
 # 0. GÉÉN nederlandse woorden in de source code
-[Cuck](https://github.com/SOQSoft/Technisch-Ontwerp/wiki/Coding-Guidelines#2-reformat-tools)
 # 1. Style guidelines
 ## 1.1 Tabs & Indenting
 Tab characters (\0x09) worden **niet** gebruikt in code. Alle indentation binnen code word gedaan d.m.v **4 spaties**
