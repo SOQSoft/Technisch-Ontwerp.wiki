@@ -1,10 +1,10 @@
-# Javascript packages for the web.
-## Utility's 
+## Javascript packages for the web.
+### Utility's 
 - https://github.com/Microsoft/TypeScript 
 - https://github.com/surveyjs/surveyjs
 - https://github.com/chartjs/Chart.js
 - https://github.com/webpack/webpack
-## Front-end frameworks
+### Front-end frameworks
 - https://github.com/facebook/react
 - https://github.com/rt2zz/redux-persist
 ---
@@ -15,8 +15,8 @@
 - https://github.com/agrublev/angularLocalStorage
 
 
-# C# frameworks
-## general
+## C# frameworks
+### general
 - https://github.com/SolutionsDesign/Algorithmia
 - https://github.com/DotNetOpenAuth/DotNetOpenAuth
 - https://github.com/nlkl/Optional
@@ -28,11 +28,11 @@
 - https://github.com/jstedfast/MailKit
 - https://github.com/zijianhuang/webapiclientgen
 
-## Website
+### Website
 - https://github.com/aspnetboilerplate/aspnetboilerplate
 - https://www.asp.net/web-api
 
-## desktop
+### desktop
 - https://github.com/lbugnion/mvvmlight
 
 
