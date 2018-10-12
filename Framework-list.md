@@ -35,40 +35,40 @@
 
 ## Javascript packages for the web.
 ### Utility's 
-- https://github.com/Microsoft/TypeScript  This
-- https://github.com/surveyjs/surveyjs     This
-- https://github.com/chartjs/Chart.js      This
-- https://github.com/webpack/webpack       This
+- https://github.com/Microsoft/TypeScript  Goedgekeurd door Stan
+- https://github.com/surveyjs/surveyjs     Goedgekeurd door Stan
+- https://github.com/chartjs/Chart.js      Goedgekeurd door Stan
+- https://github.com/webpack/webpack       Goedgekeurd door Stan
 ### Front-end frameworks
-- https://github.com/facebook/react        This
-- https://github.com/rt2zz/redux-persist   This
+- https://github.com/facebook/react        Goedgekeurd door Stan
+- https://github.com/rt2zz/redux-persist   Goedgekeurd door Stan
 ---
-- https://github.com/vuejs/vue             This
-- https://vuejs.org/v2/cookbook/client-side-storage.html   This
+- https://github.com/vuejs/vue             Goedgekeurd door Stan
+- https://vuejs.org/v2/cookbook/client-side-storage.html   Goedgekeurd door Stan
 ---
-- https://github.com/angular/angular       Maybe
-- https://github.com/agrublev/angularLocalStorage   Maybe
+- https://github.com/angular/angular       Afvaller
+- https://github.com/agrublev/angularLocalStorage   Afvaller
 
 
 ## C# frameworks
 ### general
-- https://github.com/SolutionsDesign/Algorithmia         This
-- https://github.com/DotNetOpenAuth/DotNetOpenAuth       This
-- https://github.com/nlkl/Optional                       This   
-- https://github.com/turquoiseowl/i18n                   This
-- https://github.com/aspnet/EntityFramework6             This
-- https://github.com/codaxy/wkhtmltopdf                  This
-- https://github.com/fluentscheduler/FluentScheduler     This
-- https://github.com/JamesNK/Newtonsoft.Json             This
-- https://github.com/jstedfast/MailKit                   This
-- https://github.com/zijianhuang/webapiclientgen         This
+- https://github.com/SolutionsDesign/Algorithmia         Goedgekeurd door Stan
+- https://github.com/DotNetOpenAuth/DotNetOpenAuth       Goedgekeurd door Stan
+- https://github.com/nlkl/Optional                       Goedgekeurd door Stan   
+- https://github.com/turquoiseowl/i18n                   Goedgekeurd door Stan
+- https://github.com/aspnet/EntityFramework6             Goedgekeurd door Stan
+- https://github.com/codaxy/wkhtmltopdf                  Goedgekeurd door Stan
+- https://github.com/fluentscheduler/FluentScheduler     Goedgekeurd door Stan
+- https://github.com/JamesNK/Newtonsoft.Json             Goedgekeurd door Stan
+- https://github.com/jstedfast/MailKit                   Goedgekeurd door Stan
+- https://github.com/zijianhuang/webapiclientgen         Goedgekeurd door Stan
 
 ### Website
-- https://github.com/aspnetboilerplate/aspnetboilerplate This
-- https://www.asp.net/web-api                            This
+- https://github.com/aspnetboilerplate/aspnetboilerplate Goedgekeurd door Stan
+- https://www.asp.net/web-api                            Goedgekeurd door Stan
 
 ### desktop
-- https://github.com/lbugnion/mvvmlight                  This
+- https://github.com/lbugnion/mvvmlight                  Goedgekeurd door Stan
 
 
 
