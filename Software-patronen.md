@@ -7,8 +7,8 @@ Een object waarvan er in het complete applicatiegeheugen maar een bestaat.
 
 public sealed class Singleton
 {
-    private static Singleton instance = null;
-    private static readonly object padlock = new object();
+    private static Singleton _instance = null;
+    private static readonly object _padlock = new object();
 
     Singleton()
     {
@@ -18,13 +18,13 @@ public sealed class Singleton
     {
         get
         {
-            lock (padlock)
+            lock (_padlock)
             {
-                if (instance == null)
+                if (_instance == null)
                 {
-                    instance = new Singleton();
+                    _instance = new Singleton();
                 }
-                return instance;
+                return _instance;
             }
         }
     }
