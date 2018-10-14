@@ -22,11 +22,25 @@
 ![](https://imgur.com/00NTwOC.jpg)
 
 ***
+
 - [Nieuwe opdracht aanmaken](#nieuwe-opdracht-aanmaken)
 - [Offerte opstellen](#offerte-opstellen)
 - [Opdracht verwerken tot een inspectie](#opdracht-verwerken-tot-een-inspectie)
-- [Inspectie annuleren](#inspectie-annuleren)
+
+![](https://imgur.com/Zevpylp.jpg)
+
+****
+
 - [Factuur opstellen](#factuur-opstellen)
+
+![](https://imgur.com/znAlxve.jpg)
+
+***
+
+- [Inspectie annuleren](#inspectie-annuleren)
+
+![](https://imgur.com/RtLY9WJ.jpg)
+
 - [Festival rapport maken](#festival-rapport-maken)
 - [Managementrapportage opvragen](#managementrapportage-opvragen)
 - [Inspecteurs inplannen](#inspecteurs-inplannen)
