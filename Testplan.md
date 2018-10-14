@@ -1,4 +1,4 @@
-tie test.
+Acceptatie test.
 
 Om te checken of ons systeem zal voldoen aan de wensen van de klant heeft ons team een lijst met requirements opgesteld waaraan de applicatie zal moeten voldoen. Op basis hiervan gaan wij acceptatietests uitvoeren, die vervolgens gaan bepalen of het product wel of niet geaccepteerd kan worden door FestiSpec. Indien Klant wordt weggelaten, komt dit doordat dit dan tegelijkertijd een andere functie kan hebben en dan geldt de andere functie. Bij de functies gevolgd door een nummer geldt dit voor ieder nummer:
 
@@ -29,9 +29,9 @@ Om te checken of ons systeem zal voldoen aan de wensen van de klant heeft ons te
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen te solliciteren.
+   <td>Een &lt;uitvoerder&gt; gaat proberen te solliciteren.
    </td>
-   <td><uitvoerder> gaat solliciteren.
+   <td>&lt;uitvoerder&gt; gaat solliciteren.
    </td>
    <td>Inspecteur 1,
 <p>
@@ -41,7 +41,7 @@ Sales-medewerker 1,
 <p>
 Manager 1
    </td>
-   <td><Uitvoerder> heeft niet gesolliciteerd.
+   <td>&lt;Uitvoerder&gt; heeft niet gesolliciteerd.
    </td>
    <td>
    </td>
@@ -59,9 +59,9 @@ Manager 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een sollicitant uit te nodigen op gesprek.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een sollicitant uit te nodigen op gesprek.
    </td>
-   <td><uitvoerder> nodigt sollicitant 2 uit op gesprek.
+   <td>&lt;uitvoerder&gt; nodigt sollicitant 2 uit op gesprek.
    </td>
    <td>Inspecteur 1/
 <p>
@@ -91,9 +91,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een sollicitant aan te nemen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een sollicitant aan te nemen.
    </td>
-   <td><uitvoerder> neemt sollicitant 2 aan.
+   <td>&lt;uitvoerder&gt; neemt sollicitant 2 aan.
    </td>
    <td>Inspecteur 1/ Operations-medewerker 1/ Sales-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -115,9 +115,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een nieuwe template aan te maken.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een nieuwe template aan te maken.
    </td>
-   <td><uitvoerder> maakt een nieuwe template aan.
+   <td>&lt;uitvoerder&gt; maakt een nieuwe template aan.
    </td>
    <td>Manager 1/ Inspecteur 1/ Sales-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -139,9 +139,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een template op te halen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een template op te halen.
    </td>
-   <td><uitvoerder> haalt een template op.
+   <td>&lt;uitvoerder&gt; haalt een template op.
    </td>
    <td>Manager 1/ Inspecteur 1/ Sales-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -163,9 +163,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een template te wijzigen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een template te wijzigen.
    </td>
-   <td><uitvoerder> wijzigt een template.
+   <td>&lt;uitvoerder&gt; wijzigt een template.
    </td>
    <td>Manager 1/ Inspecteur 1/ Sales-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -187,9 +187,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een nieuwe opdracht aan te maken.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een nieuwe opdracht aan te maken.
    </td>
-   <td><uitvoerder> maakt een nieuwe opdracht aan.
+   <td>&lt;uitvoerder&gt; maakt een nieuwe opdracht aan.
    </td>
    <td>Manager 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -211,7 +211,7 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een offerte op te stellen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een offerte op te stellen.
    </td>
    <td><uitvoerder> stelt een offerte op.
    </td>
@@ -235,9 +235,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een opdracht te verwerken tot een inspectie.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een opdracht te verwerken tot een inspectie.
    </td>
-   <td><uitvoerder> verwerkt de opdracht tot een inspectie.
+   <td>&lt;uitvoerder&gt; verwerkt de opdracht tot een inspectie.
    </td>
    <td>Manager 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -259,9 +259,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een inspectie te annuleren.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een inspectie te annuleren.
    </td>
-   <td><uitvoerder> annuleert een inspectie.
+   <td>&lt;uitvoerder&gt; annuleert een inspectie.
    </td>
    <td>Manager 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -283,7 +283,7 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een factuur op te stellen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een factuur op te stellen.
    </td>
    <td><uitvoerder> stelt een factuur op.
    </td>
@@ -307,9 +307,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een festival rapport aan te maken.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een festival rapport aan te maken.
    </td>
-   <td><uitvoerder> maakt een festival rapport aan.
+   <td>&lt;uitvoerder&gt; maakt een festival rapport aan.
    </td>
    <td>Manager 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -331,7 +331,7 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een rapportage op te vragen
+   <td>Een &lt;uitvoerder&gt; gaat proberen een rapportage op te vragen
    </td>
    <td><uitvoerder> vraagt een rapportage op.
    </td>
@@ -355,9 +355,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een inspecteur in te plannen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een inspecteur in te plannen.
    </td>
-   <td><uitvoerder> plant de inspecteur in.
+   <td>&lt;uitvoerder&gt; plant de inspecteur in.
    </td>
    <td>Manager 1/ Inspecteur 1/ Sales-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
@@ -367,13 +367,13 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <medewerker> gaat zich proberen ziek te melden.
+   <td>Een &lt;medewerker&gt; gaat zich proberen ziek te melden.
    </td>
-   <td><medewerker> meldt zich ziek.
+   <td>&lt;medewerker&gt; meldt zich ziek.
    </td>
    <td>Manager 1/ Inspecteur 1/ Sales-medewerker 1/ Operations-medewerker 1
    </td>
-   <td>De <medewerker> heeft zich ziek gemeld.
+   <td>De &lt;medewerker&gt; heeft zich ziek gemeld.
    </td>
    <td>
    </td>
@@ -397,19 +397,19 @@ Sollicitant 1
    </td>
    <td>Operations-medewerker 1
    </td>
-   <td>De <medewerker> is vervangen door <andere medewerker met dezelfde functie>
+   <td>De &lt;medewerker&gt; is vervangen door <andere medewerker met dezelfde functie>
    </td>
    <td>
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder gaat proberen vervanging te regelen voor een <medewerker>
+   <td>Een &lt;uitvoerder&gt; gaat proberen vervanging te regelen voor een <medewerker>
    </td>
-   <td><uitvoerder> regelt vervanging voor <medewerker>
+   <td>&lt;uitvoerder&gt; regelt vervanging voor <medewerker>
    </td>
    <td>Sales-medewerker 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
-   <td>De <medewerker> is niet vervangen.
+   <td>De &lt;medewerker&gt; is niet vervangen.
    </td>
    <td>
    </td>
@@ -427,9 +427,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een wijziging in de gegevens van een inspecteur door te voeren.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een wijziging in de gegevens van een inspecteur door te voeren.
    </td>
-   <td><uitvoerder> voert de wijziging van de gegevens van Inspecteur 1 door in het systeem.
+   <td>&lt;uitvoerder&gt; voert de wijziging van de gegevens van Inspecteur 1 door in het systeem.
    </td>
    <td>Sales-medewerker 1/ Inspecteur 2/ Manager 1/ Klant 1/ Sollicitant 1
    </td>
@@ -439,9 +439,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een verzoek te versturen om zijn gegevens te wijzigen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een verzoek te versturen om zijn gegevens te wijzigen.
    </td>
-   <td><medewerker> verstuurt een verzoek om zijn gegevens te wijzigen
+   <td>&lt;medewerker&gt; verstuurt een verzoek om zijn gegevens te wijzigen
    </td>
    <td>Sales-medewerker 1/ Inspecteur 1/ Operations-medewerker 1/ Manager 1/ Sollicitant 1/ Klant 1
    </td>
@@ -451,7 +451,7 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <medewerker> gaat proberen zijn beschikbaarheid op te geven.
+   <td>Een &lt;medewerker&gt; gaat proberen zijn beschikbaarheid op te geven.
    </td>
    <td><medewerker> geeft zijn beschikbaarheid op.
    </td>
@@ -487,13 +487,13 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een inspectie uit te voeren.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een inspectie uit te voeren.
    </td>
-   <td><uitvoerder> voert een inspectie uit.
+   <td>&lt;uitvoerder&gt; voert een inspectie uit.
    </td>
    <td>Sales-medewerker 1/ Manager 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
-   <td>De <uitvoerder> heeft de inspectie niet uitgevoerd.
+   <td>De &lt;uitvoerder&gt; heeft de inspectie niet uitgevoerd.
    </td>
    <td>
    </td>
@@ -511,13 +511,13 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een vraag te beantwoorden.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een vraag te beantwoorden.
    </td>
-   <td><uitvoerder> beantwoordt een vraag.
+   <td>&lt;uitvoerder&gt; beantwoordt een vraag.
    </td>
    <td>Sales-medewerker 1/ Manager 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
-   <td>De <uitvoerder> heeft de vraag niet beantwoord.
+   <td>De &lt;uitvoerder&gt; heeft de vraag niet beantwoord.
    </td>
    <td>
    </td>
@@ -535,13 +535,13 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een ingevulde vragenlijst te verzenden.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een ingevulde vragenlijst te verzenden.
    </td>
-   <td><uitvoerder> verzendt een ingevulde vragenlijst.
+   <td>&lt;uitvoerder&gt; verzendt een ingevulde vragenlijst.
    </td>
    <td>Sales-medewerker 1/ Manager 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
-   <td>De <uitvoerder> heeft de ingevulde vragenlijst niet verzonden.
+   <td>De &lt;uitvoerder&gt; heeft de ingevulde vragenlijst niet verzonden.
    </td>
    <td>
    </td>
@@ -559,25 +559,25 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een antwoord te wijzigen.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een antwoord te wijzigen.
    </td>
-   <td><uitvoerder> wijzigt een antwoord.
+   <td>&lt;uitvoerder&gt; wijzigt een antwoord.
    </td>
    <td>Sales-medewerker 1/ Manager 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
-   <td>De <uitvoerder> heeft het antwoord niet gewijzigd.
+   <td>De &lt;uitvoerder&gt; heeft het antwoord niet gewijzigd.
    </td>
    <td>
    </td>
   </tr>
   <tr>
-   <td>Een <medewerker> gaat proberen zich beter te melden.
+   <td>Een &lt;medewerker&gt; gaat proberen zich beter te melden.
    </td>
-   <td><medewerker> meldt zich beter.
+   <td>&lt;medewerker&gt; meldt zich beter.
    </td>
    <td>Sales-medewerker 1/ Inspecteur 1/ Operations-medewerker 1/ Manager 1/ Sollicitant 1
    </td>
-   <td>De <medewerker> heeft zich beter gemeld.
+   <td>De &lt;medewerker&gt; heeft zich beter gemeld.
    </td>
    <td>
    </td>
@@ -607,9 +607,9 @@ Sollicitant 1
    </td>
   </tr>
   <tr>
-   <td>Een <uitvoerder> gaat proberen een nieuwe klant aan te maken.
+   <td>Een &lt;uitvoerder&gt; gaat proberen een nieuwe klant aan te maken.
    </td>
-   <td><uitvoerder> maakt een nieuwe klant aan.
+   <td>&lt;uitvoerder&gt; maakt een nieuwe klant aan.
    </td>
    <td>Manager 1/ Inspecteur 1/ Operations-medewerker 1/ Klant 1/ Sollicitant 1
    </td>
