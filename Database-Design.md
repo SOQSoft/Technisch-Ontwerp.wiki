@@ -14,6 +14,10 @@
 - [Template ophalen](#template-ophalen)
 - [Template wijzigen](#template-wijzigen)
 - [Vragenlijst maken](#vragenlijst-maken)
+
+![](https://imgur.com/00NTwOC.jpg)
+
+***
 - [Nieuwe opdracht aanmaken](#nieuwe-opdracht-aanmaken)
 - [Offerte opstellen](#offerte-opstellen)
 - [Opdracht verwerken tot een inspectie](#opdracht-verwerken-tot-een-inspectie)
