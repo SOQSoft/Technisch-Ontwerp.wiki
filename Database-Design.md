@@ -1,10 +1,10 @@
-![](https://imgur.com/a/ac365VP.jpg)
+![](https://imgur.com/a/ac365VP.png)
 ***
 
 - [Sollicitant meldt zich aan](#sollicitant-meldt-zich-aan)
 - [Sollicitant uitnodigen voor gesprek](#sollicitant-uitnodigen-voor-gesprek)
 - [Sollicitant aannemen](#sollicitant-aannemen)
-![](https://imgur.com/a/vimDdtB.jpg)
+![](https://imgur.com/a/vimDdtB.png)
 
 ***
 
