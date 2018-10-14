@@ -14,6 +14,10 @@
 - [Template ophalen](#template-ophalen)
 - [Template wijzigen](#template-wijzigen)
 - [Vragenlijst maken](#vragenlijst-maken)
+- [Inspectie uitvoeren](#inspectie-uitvoeren)
+- [Vraag beantwoorden](#vraag-beantwoorden)
+- [Ingevulde vragenlijst verzenden](#ingevulde-vragenlijst-verzenden)
+- [Antwoord wijzigen](#antwoord-wijzigen)
 
 ![](https://imgur.com/00NTwOC.jpg)
 
@@ -30,8 +34,4 @@
 - [Wijziging inspecteurgegevens doorvoeren](#wijziging-inspecteurgegevens-doorvoeren)
 - [Inspecteurgegevens wijzigen](#inspecteurgegevens-wijzigen)
 - [Beschikbaarheid opgeven](#beschikbaarheid-opgeven)
-- [Inspectie uitvoeren](#inspectie-uitvoeren)
-- [Vraag beantwoorden](#vraag-beantwoorden)
-- [Ingevulde vragenlijst verzenden](#ingevulde-vragenlijst-verzenden)
-- [Antwoord wijzigen](#antwoord-wijzigen)
 - [Nieuwe klant aanmelden](#nieuwe-klant-aanmelden)
