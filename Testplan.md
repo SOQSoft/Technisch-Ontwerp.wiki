@@ -1,4 +1,4 @@
-Acceptatie test.
+## Acceptatie test.
 
 Om te checken of ons systeem zal voldoen aan de wensen van de klant heeft ons team een lijst met requirements opgesteld waaraan de applicatie zal moeten voldoen. Op basis hiervan gaan wij acceptatietests uitvoeren, die vervolgens gaan bepalen of het product wel of niet geaccepteerd kan worden door FestiSpec. Indien Klant wordt weggelaten, komt dit doordat dit dan tegelijkertijd een andere functie kan hebben en dan geldt de andere functie. Bij de functies gevolgd door een nummer geldt dit voor ieder nummer:
 
