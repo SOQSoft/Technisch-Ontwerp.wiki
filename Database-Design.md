@@ -41,11 +41,36 @@
 
 ![](https://imgur.com/RtLY9WJ.jpg)
 
-- [Festival rapport maken](#festival-rapport-maken)
-- [Managementrapportage opvragen](#managementrapportage-opvragen)
+***
+
 - [Inspecteurs inplannen](#inspecteurs-inplannen)
 - [Vervanging regelen voor zieken](#vervanging-regelen-voor-zieken)
+- [Beschikbaarheid opgeven](#beschikbaarheid-opgeven)
+
+![](https://imgur.com/sht982S.jpg)
+
+***
+
 - [Wijziging inspecteurgegevens doorvoeren](#wijziging-inspecteurgegevens-doorvoeren)
 - [Inspecteurgegevens wijzigen](#inspecteurgegevens-wijzigen)
-- [Beschikbaarheid opgeven](#beschikbaarheid-opgeven)
+
+![](https://imgur.com/81Rydv7.jpg)
+
+
+***
+
+- [Festival rapport maken](#festival-rapport-maken)
+
+![](https://imgur.com/1L6dL5V.jpg)
+
+***
+
+- [Managementrapportage opvragen](#managementrapportage-opvragen)
+
+De hele database
+
+***
+
 - [Nieuwe klant aanmelden](#nieuwe-klant-aanmelden)
+
+![](https://imgur.com/3OxR7QV.jpg)
