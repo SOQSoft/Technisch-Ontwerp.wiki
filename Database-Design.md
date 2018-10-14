@@ -1,4 +1,7 @@
 ![](https://imgur.com/a/ac365VP.png)
+![](https://i.imgur.com/JlVdDpY.png)
+![](https://imgur.com/JlVdDpY)
+
 ***
 
 - [Sollicitant meldt zich aan](#sollicitant-meldt-zich-aan)
