@@ -1,1 +1,1 @@
-![](https://i.imgur.com/3BEN15k.png)
+![Database design](https://i.imgur.com/3BEN15k.png)
