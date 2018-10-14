@@ -1,11 +1,13 @@
-![Database design](https://i.imgur.com/3BEN15k.png)
+
+***
+
 - [Sollicitant meldt zich aan](#sollicitant-meldt-zich-aan)
-
-![](https://imgur.com/odKzdoG.jpg)
 - [Sollicitant uitnodigen voor gesprek](#sollicitant-uitnodigen-voor-gesprek)
-
-![](https://imgur.com/klm7xrt.jpg)
 - [Sollicitant aannemen](#sollicitant-aannemen)
+![](https://imgur.com/a/vimDdtB.jpg)
+
+***
+
 - [Nieuw template maken](#nieuw-template-maken)
 - [Template ophalen](#template-ophalen)
 - [Template wijzigen](#template-wijzigen)
