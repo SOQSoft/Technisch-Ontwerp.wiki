@@ -89,12 +89,16 @@ class Program
             {
                 case 0:
                     return new Manager();
+                break;
                 case 1:
+                break;
                 case 2:
                     return new Clerk();
+                break;
                 case 3:
                 default:
                     return new Programmer();
+                break;
             }
         }
     }
