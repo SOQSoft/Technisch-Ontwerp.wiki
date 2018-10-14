@@ -1,7 +1,9 @@
 ![Database design](https://i.imgur.com/3BEN15k.png)
 - [Sollicitant meldt zich aan](#sollicitant-meldt-zich-aan)
+
 ![](https://imgur.com/klm7xrt.jpg)
 - [Sollicitant uitnodigen voor gesprek](#sollicitant-uitnodigen-voor-gesprek)
+
 ![](https://imgur.com/klm7xrt.jpg)
 - [Sollicitant aannemen](#sollicitant-aannemen)
 - [Nieuw template maken](#nieuw-template-maken)
