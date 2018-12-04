@@ -107,3 +107,21 @@ class Program
 ## mvvm
 
 Model view view model is een patroon dat gebruikt word om het model van de view te scheiden en de viewlogica van de view te scheiden zodat de view alleen nog maar de template met de aangeleverde waarden bevat. meer informatie staat [hier](https://blogs.msdn.microsoft.com/msgulfcommunity/2013/03/13/understanding-the-basics-of-mvvm-design-pattern/) beschreven
+
+```
+##Repository pattern
+
+```csharp
+public interface Repository<T> {
+
+    List<T> readAll();
+
+    T read(Criteria criteria);
+
+    T create(T entity);
+
+    T update(T entity);
+
+    T delete(T entity);
+
+}
