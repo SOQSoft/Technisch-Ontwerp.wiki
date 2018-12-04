@@ -108,8 +108,10 @@ class Program
 
 Model view view model is een patroon dat gebruikt word om het model van de view te scheiden en de viewlogica van de view te scheiden zodat de view alleen nog maar de template met de aangeleverde waarden bevat. meer informatie staat [hier](https://blogs.msdn.microsoft.com/msgulfcommunity/2013/03/13/understanding-the-basics-of-mvvm-design-pattern/) beschreven
 
-```
-##Repository pattern
+
+## Repository pattern
+
+Repository pattern verlegd de verantwoordelijkheid van data opslag naar een locatie. Met als gevolg dat de logica code los gemaakt kan worden van de query code. Deze splitsing zorgt ook voor een betere onderhoudbaarheid van de code
 
 ```csharp
 public interface Repository<T> {
@@ -125,3 +127,16 @@ public interface Repository<T> {
     T delete(T entity);
 
 }
+```
+
+## Dependency Injection
+
+Dependency injection verlegd de verantwoordelijkheid van het aanmaken van de klasses
+
+```csharp
+public void setService(Service service) {
+    // Save the reference to the passed-in service inside this client.
+    this.service = service;
+}
+```
+
