@@ -1,6 +1,6 @@
 # Sofware patronen
 
-## singleton pattern
+## Singleton pattern
 Een object waarvan er in het complete applicatiegeheugen maar een bestaat.
 
 ```csharp
@@ -140,3 +140,6 @@ public void setService(Service service) {
 }
 ```
 
+## MVC
+
+Dit geeft een goede scheiding van verantwoordelijkheden
